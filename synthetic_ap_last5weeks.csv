@@ -1,0 +1,131 @@
+district,fiscal_year,month,week,disease,cases,deaths
+Srikakulam,2025-26,November,46,Dengue,0,0
+Vizianagaram,2025-26,November,46,Malaria,16354,163
+Visakhapatnam,2025-26,November,46,Dengue,0,0
+East Godavari,2025-26,November,46,Dengue,268,2
+West Godavari,2025-26,November,46,Dengue,0,0
+Krishna,2025-26,November,46,Dengue,14271,142
+Guntur,2025-26,November,46,Dengue,18743,187
+Prakasam,2025-26,November,46,Dengue,0,0
+Nellore,2025-26,November,46,Dengue,0,0
+Chittoor,2025-26,November,46,Malaria,3677,36
+Kadapa,2025-26,November,46,Dengue,0,0
+Anantapur,2025-26,November,46,Malaria,2338,23
+Kurnool,2025-26,November,46,Dengue,0,0
+Parvathipuram,2025-26,November,46,Dengue,8993,89
+ASR District,2025-26,November,46,Dengue,9830,98
+Alluri Sitharama Raju,2025-26,November,46,Dengue,0,0
+Konaseema,2025-26,November,46,Dengue,0,0
+NTR,2025-26,November,46,Dengue,18765,187
+Eluru,2025-26,November,46,Dengue,0,0
+Bapatla,2025-26,November,46,Dengue,12643,126
+Palnadu,2025-26,November,46,Dengue,11268,112
+Tirupati,2025-26,November,46,Malaria,7287,72
+Annamayya,2025-26,November,46,Dengue,7115,71
+Sri Satya Sai,2025-26,November,46,Dengue,7178,71
+Kakinada,2025-26,November,46,Dengue,5181,51
+Manyam,2025-26,November,46,Dengue,12396,123
+Srikakulam,2025-26,November,45,Dengue,225,2
+Vizianagaram,2025-26,November,45,Dengue,0,0
+Visakhapatnam,2025-26,November,45,Dengue,23449,234
+East Godavari,2025-26,November,45,Dengue,16709,167
+West Godavari,2025-26,November,45,Dengue,30,0
+Krishna,2025-26,November,45,Dengue,11819,118
+Guntur,2025-26,November,45,Dengue,14470,144
+Prakasam,2025-26,November,45,Dengue,0,0
+Nellore,2025-26,November,45,Dengue,1868,18
+Chittoor,2025-26,November,45,Malaria,0,0
+Kadapa,2025-26,November,45,Dengue,10679,106
+Anantapur,2025-26,November,45,Dengue,13153,131
+Kurnool,2025-26,November,45,Dengue,6345,63
+Parvathipuram,2025-26,November,45,Dengue,357,3
+ASR District,2025-26,November,45,Malaria,0,0
+Alluri Sitharama Raju,2025-26,November,45,Dengue,0,0
+Konaseema,2025-26,November,45,Dengue,10549,105
+NTR,2025-26,November,45,Dengue,4476,44
+Eluru,2025-26,November,45,Dengue,10031,100
+Bapatla,2025-26,November,45,Dengue,3055,30
+Palnadu,2025-26,November,45,Dengue,3296,32
+Tirupati,2025-26,November,45,Dengue,0,0
+Annamayya,2025-26,November,45,Dengue,0,0
+Sri Satya Sai,2025-26,November,45,Malaria,0,0
+Kakinada,2025-26,November,45,Dengue,20945,209
+Manyam,2025-26,November,45,Dengue,13755,137
+Srikakulam,2025-26,October,44,Dengue,1687,16
+Vizianagaram,2025-26,October,44,Dengue,0,0
+Visakhapatnam,2025-26,October,44,Dengue,0,0
+East Godavari,2025-26,October,44,Dengue,7359,73
+West Godavari,2025-26,October,44,Dengue,0,0
+Krishna,2025-26,October,44,Dengue,0,0
+Guntur,2025-26,October,44,Dengue,4596,45
+Prakasam,2025-26,October,44,Dengue,1253,12
+Nellore,2025-26,October,44,Dengue,6610,66
+Chittoor,2025-26,October,44,Dengue,21712,217
+Kadapa,2025-26,October,44,Dengue,8883,88
+Anantapur,2025-26,October,44,Dengue,0,0
+Kurnool,2025-26,October,44,Dengue,0,0
+Parvathipuram,2025-26,October,44,Dengue,0,0
+ASR District,2025-26,October,44,Dengue,1472,14
+Alluri Sitharama Raju,2025-26,October,44,Malaria,0,0
+Konaseema,2025-26,October,44,Dengue,15043,150
+NTR,2025-26,October,44,Dengue,41610,416
+Eluru,2025-26,October,44,Malaria,0,0
+Bapatla,2025-26,October,44,Dengue,7742,77
+Palnadu,2025-26,October,44,Dengue,0,0
+Tirupati,2025-26,October,44,Dengue,2514,25
+Annamayya,2025-26,October,44,Malaria,6326,63
+Sri Satya Sai,2025-26,October,44,Dengue,0,0
+Kakinada,2025-26,October,44,Dengue,0,0
+Manyam,2025-26,October,44,Dengue,7908,79
+Srikakulam,2025-26,October,43,Dengue,5983,59
+Vizianagaram,2025-26,October,43,Dengue,0,0
+Visakhapatnam,2025-26,October,43,Dengue,0,0
+East Godavari,2025-26,October,43,Dengue,31558,315
+West Godavari,2025-26,October,43,Malaria,15048,150
+Krishna,2025-26,October,43,Dengue,16239,162
+Guntur,2025-26,October,43,Dengue,2311,23
+Prakasam,2025-26,October,43,Dengue,0,0
+Nellore,2025-26,October,43,Dengue,0,0
+Chittoor,2025-26,October,43,Dengue,0,0
+Kadapa,2025-26,October,43,Malaria,24526,245
+Anantapur,2025-26,October,43,Malaria,2798,27
+Kurnool,2025-26,October,43,Dengue,21031,210
+Parvathipuram,2025-26,October,43,Dengue,0,0
+ASR District,2025-26,October,43,Dengue,9804,98
+Alluri Sitharama Raju,2025-26,October,43,Dengue,6661,66
+Konaseema,2025-26,October,43,Malaria,0,0
+NTR,2025-26,October,43,Dengue,26377,263
+Eluru,2025-26,October,43,Dengue,0,0
+Bapatla,2025-26,October,43,Dengue,0,0
+Palnadu,2025-26,October,43,Dengue,12550,125
+Tirupati,2025-26,October,43,Malaria,4250,42
+Annamayya,2025-26,October,43,Dengue,8637,86
+Sri Satya Sai,2025-26,October,43,Dengue,5475,54
+Kakinada,2025-26,October,43,Dengue,0,0
+Manyam,2025-26,October,43,Dengue,0,0
+Srikakulam,2025-26,October,42,Dengue,0,0
+Vizianagaram,2025-26,October,42,Malaria,16038,160
+Visakhapatnam,2025-26,October,42,Dengue,4708,47
+East Godavari,2025-26,October,42,Dengue,10568,105
+West Godavari,2025-26,October,42,Dengue,122,1
+Krishna,2025-26,October,42,Dengue,11203,112
+Guntur,2025-26,October,42,Malaria,2338,23
+Prakasam,2025-26,October,42,Malaria,1451,14
+Nellore,2025-26,October,42,Dengue,6576,65
+Chittoor,2025-26,October,42,Dengue,5474,54
+Kadapa,2025-26,October,42,Dengue,36537,365
+Anantapur,2025-26,October,42,Dengue,0,0
+Kurnool,2025-26,October,42,Malaria,0,0
+Parvathipuram,2025-26,October,42,Dengue,8355,83
+ASR District,2025-26,October,42,Dengue,0,0
+Alluri Sitharama Raju,2025-26,October,42,Dengue,0,0
+Konaseema,2025-26,October,42,Dengue,0,0
+NTR,2025-26,October,42,Malaria,32615,326
+Eluru,2025-26,October,42,Dengue,0,0
+Bapatla,2025-26,October,42,Dengue,0,0
+Palnadu,2025-26,October,42,Dengue,31568,315
+Tirupati,2025-26,October,42,Dengue,0,0
+Annamayya,2025-26,October,42,Malaria,41497,414
+Sri Satya Sai,2025-26,October,42,Dengue,0,0
+Kakinada,2025-26,October,42,Dengue,26441,264
+Manyam,2025-26,October,42,Dengue,1177,11

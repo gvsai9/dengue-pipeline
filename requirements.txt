@@ -1,0 +1,25 @@
+# requirements.txt
+
+# --- Server ---
+flask
+gunicorn
+pyOpenSSL
+
+# --- Data & ML ---
+pandas
+numpy
+lightgbm
+scikit-learn
+joblib
+
+# --- Geospatial ---
+geopandas
+gee_service_account.json
+
+# --- Database ---
+sqlalchemy
+pymysql         # For local MySQL testing
+psycopg2-binary # For the Render Postgres server
+
+# --- GEE ---
+earthengine-api

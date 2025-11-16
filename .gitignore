@@ -1,0 +1,13 @@
+# .gitignore
+
+# Ignore your virtual environment
+myenv/
+
+# Ignore Python cache
+__pycache__/
+
+# --- CRITICAL: IGNORE YOUR SECRET KEY ---
+gee_service_account.json
+
+# Ignore local database file if you have one
+*.sqlite
